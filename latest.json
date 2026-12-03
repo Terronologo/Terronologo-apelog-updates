@@ -1,7 +1,7 @@
 {
   "version": "7.0.1",
   "released": "2026-12-03",
-  "notes_it": "",
-  "notes_en": "",
+  "notes_it": "Corretto \"Mantieni il foglio aperto\" con GridCraft (versioni recenti): le righe vengono scritte subito nel foglio aperto, GridCraft si riapre se viene chiuso e non si apre più una seconda finestra se il file è già aperto. Nessuna riga viene più sovrascritta quando GridCraft non risponde.",
+  "notes_en": "Fixed \"Keep spreadsheet open\" with GridCraft (recent versions): rows are written straight into the open sheet, GridCraft reopens if it is closed, and no second window opens when the file is already open. Rows are no longer overwritten when GridCraft does not respond.",
   "download_url": "https://gumroad.com/library"
 }
