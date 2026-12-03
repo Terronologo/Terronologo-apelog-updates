@@ -1,7 +1,7 @@
 {
-  "version": "7.0.1",
+  "version": "7.0.2",
   "released": "2026-12-03",
-  "notes_it": "Corretto \"Mantieni il foglio aperto\" con GridCraft (versioni recenti): le righe vengono scritte subito nel foglio aperto, GridCraft si riapre se viene chiuso e non si apre più una seconda finestra se il file è già aperto. Nessuna riga viene più sovrascritta quando GridCraft non risponde.",
-  "notes_en": "Fixed \"Keep spreadsheet open\" with GridCraft (recent versions): rows are written straight into the open sheet, GridCraft reopens if it is closed, and no second window opens when the file is already open. Rows are no longer overwritten when GridCraft does not respond.",
+  "notes_it": "Interfaccia più chiara: ogni interruttore che accende o spegne qualcosa (Trigger, Output ASCII, Output Excel, Input Ausiliari, Super Picchio) mostra sotto la scritta ON/OFF; nei trigger lo switch del Main Log ha la sua scritta sotto. Licenza: senza internet ApeLog funziona fino a 30 giorni dall'ultima verifica online su quel PC. IMPORTANTE: dopo l'aggiornamento avvia ApeLog una volta con internet. Il controllo aggiornamenti vede subito le nuove versioni.",
+  "notes_en": "Clearer interface: every switch that turns something on or off (Triggers, ASCII Output, Excel Output, Auxiliary Inputs, Super Picchio) now shows ON/OFF underneath; in triggers the Main Log switch has its own label underneath. License: without internet, ApeLog works for up to 30 days after the last online check on that PC. IMPORTANT: after updating, start ApeLog once with internet. The update check now sees new versions right away.",
   "download_url": "https://gumroad.com/library"
 }
