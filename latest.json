@@ -1,7 +1,7 @@
 {
-  "version": "6.9.20",
-  "released": "2026-10-20",
-  "notes_it": "Novità: Event Log con screenshot (area o finestra scelta dall'utente) nel foglio \"Event Log\", con nomi file componibili, miniatura in cella e link all'originale; pulsanti manuali dinamici (aggiungi/rimuovi, area scorrevole); in Modalità Compatta restano solo i pulsanti personalizzati.",
-  "notes_en": "New: Event Log with screenshots (user-chosen area or window) in an \"Event Log\" sheet, with composable file names, in-cell thumbnail and link to the original; dynamic manual buttons (add/remove, scrollable area); Mini Mode shows only customized buttons.",
-  "download_url": "https://gumroad.com/library"
+    "version":  "7.0.0",
+    "released":  "2026-12-03",
+    "notes_it":  "\"Mantieni il foglio aperto\": GridCraft viene trovato anche se è installato in una cartella o su un disco diversi; se non viene trovato, ApeLog chiede dove si trova gridcraft.exe e lo ricorda. Il pulsante \"Controlla aggiornamenti\" porta alla libreria Gumroad, valida per ogni acquirente.",
+    "notes_en":  "\"Keep spreadsheet open\": GridCraft is now found even when installed in a different folder or drive; if it is not found, ApeLog asks where gridcraft.exe is and remembers it. The \"Check for updates\" button opens the Gumroad library, which works for every buyer.",
+    "download_url":  "https://gumroad.com/library"
 }
