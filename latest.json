@@ -1,7 +1,7 @@
 {
-    "version":  "7.0.0",
-    "released":  "2026-12-03",
-    "notes_it":  "\"Mantieni il foglio aperto\": GridCraft viene trovato anche se è installato in una cartella o su un disco diversi; se non viene trovato, ApeLog chiede dove si trova gridcraft.exe e lo ricorda. Il pulsante \"Controlla aggiornamenti\" porta alla libreria Gumroad, valida per ogni acquirente.",
-    "notes_en":  "\"Keep spreadsheet open\": GridCraft is now found even when installed in a different folder or drive; if it is not found, ApeLog asks where gridcraft.exe is and remembers it. The \"Check for updates\" button opens the Gumroad library, which works for every buyer.",
-    "download_url":  "https://gumroad.com/library"
+  "version": "7.0.1",
+  "released": "2026-12-03",
+  "notes_it": "",
+  "notes_en": "",
+  "download_url": "https://gumroad.com/library"
 }
